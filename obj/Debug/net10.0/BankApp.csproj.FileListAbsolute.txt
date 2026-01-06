@@ -1,0 +1,14 @@
+D:\Nueva carpeta (3)\Luciano Bucher\Mi GitHub\BankApp\BankApp\bin\Debug\net10.0\BankApp.exe
+D:\Nueva carpeta (3)\Luciano Bucher\Mi GitHub\BankApp\BankApp\bin\Debug\net10.0\BankApp.deps.json
+D:\Nueva carpeta (3)\Luciano Bucher\Mi GitHub\BankApp\BankApp\bin\Debug\net10.0\BankApp.runtimeconfig.json
+D:\Nueva carpeta (3)\Luciano Bucher\Mi GitHub\BankApp\BankApp\bin\Debug\net10.0\BankApp.dll
+D:\Nueva carpeta (3)\Luciano Bucher\Mi GitHub\BankApp\BankApp\bin\Debug\net10.0\BankApp.pdb
+D:\Nueva carpeta (3)\Luciano Bucher\Mi GitHub\BankApp\BankApp\obj\Debug\net10.0\BankApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Nueva carpeta (3)\Luciano Bucher\Mi GitHub\BankApp\BankApp\obj\Debug\net10.0\BankApp.AssemblyInfoInputs.cache
+D:\Nueva carpeta (3)\Luciano Bucher\Mi GitHub\BankApp\BankApp\obj\Debug\net10.0\BankApp.AssemblyInfo.cs
+D:\Nueva carpeta (3)\Luciano Bucher\Mi GitHub\BankApp\BankApp\obj\Debug\net10.0\BankApp.csproj.CoreCompileInputs.cache
+D:\Nueva carpeta (3)\Luciano Bucher\Mi GitHub\BankApp\BankApp\obj\Debug\net10.0\BankApp.dll
+D:\Nueva carpeta (3)\Luciano Bucher\Mi GitHub\BankApp\BankApp\obj\Debug\net10.0\refint\BankApp.dll
+D:\Nueva carpeta (3)\Luciano Bucher\Mi GitHub\BankApp\BankApp\obj\Debug\net10.0\BankApp.pdb
+D:\Nueva carpeta (3)\Luciano Bucher\Mi GitHub\BankApp\BankApp\obj\Debug\net10.0\BankApp.genruntimeconfig.cache
+D:\Nueva carpeta (3)\Luciano Bucher\Mi GitHub\BankApp\BankApp\obj\Debug\net10.0\ref\BankApp.dll
