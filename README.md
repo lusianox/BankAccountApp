@@ -3,19 +3,24 @@
 Simple C# console application to manage a bank account.
 
 ## Features
-- Create bank account
+- Create a bank account
 - Deposit money
 - Withdraw money with balance validation
 - Display current balance
-- Input validation and error handling
+- Input validation and exception handling
 
-## Concepts used
+## Concepts practiced
 - Object-Oriented Programming (OOP)
 - Encapsulation
 - Constructors
+- Methods
 - Exception handling
 - Loops and conditionals
 - Console input/output
+
+## Technologies
+- C#
+- .NET (Console Application)
 
 ## How to run
 1. Clone the repository
