@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 
 namespace BankApp.Models
 {
@@ -19,12 +20,15 @@ namespace BankApp.Models
             Balance = initialBalance;
         }
 
+        private List<Transaction> _transactions = new List<Transaction>();
+
         public void Deposit(int amount)
         {
             if (amount <= 0)
                 throw new ArgumentException("Deposit amount must be positive.");
 
             Balance += amount;
+            _transactions.Add(new Transaction("Deposit", amount));
         }
 
         public void Withdraw(int amount)
@@ -36,10 +40,25 @@ namespace BankApp.Models
                 throw new InvalidOperationException("Insufficient funds.");
 
             Balance -= amount;
+            _transactions.Add(new Transaction("Withdraw", amount));
         }
         public void ShowInfo()
         {
             Console.WriteLine($"Owner: {Owner} | Balance: ${Balance}");
+        }
+
+        public void ShowTransactions()
+        {
+            if (_transactions.Count == 0)
+            {
+                Console.WriteLine("No transactions yet.");
+                return;            
+            }
+
+            foreach (var t in _transactions)
+            {
+                Console.WriteLine($"{t.Date} - {t.Type}: ${t.Amount}");
+            }
         }
     }
 }

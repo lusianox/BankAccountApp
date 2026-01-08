@@ -8,6 +8,7 @@ Simple C# console application to manage a bank account.
 - Withdraw money with balance validation
 - Display current balance
 - Input validation and exception handling
+- Transaction history with date and time
 
 ## Concepts practiced
 - Object-Oriented Programming (OOP)
@@ -17,6 +18,8 @@ Simple C# console application to manage a bank account.
 - Exception handling
 - Loops and conditionals
 - Console input/output
+- Lists and collections
+- Separation of responsibilities
 
 ## Technologies
 - C#

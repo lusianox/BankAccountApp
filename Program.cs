@@ -10,7 +10,8 @@ while (!exit)
     Console.WriteLine("2. Deposit");
     Console.WriteLine("3. Withdraw");
     Console.WriteLine("4. Show balance");
-    Console.WriteLine("5. Exit");
+    Console.WriteLine("5. Show transactions");
+    Console.WriteLine("6. Exit");
     Console.Write("Choose an option: ");
 
     string option = Console.ReadLine();
@@ -107,7 +108,17 @@ while (!exit)
             Console.WriteLine($"Current balance: ${account.Balance}");
             break;
 
-        case "5": // Exit
+        case "5": // Show transactions
+            if (account == null)
+            {
+                Console.WriteLine("No account created yet.");
+                break;
+            }
+
+            account.ShowTransactions();
+            break;
+
+        case "6": // Exit
             exit = true;
             break;
 
